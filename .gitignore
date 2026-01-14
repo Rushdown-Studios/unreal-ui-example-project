@@ -1,0 +1,8 @@
+Binaries/
+Build/
+Saved/
+Intermediate/
+DerivedDataCache/
+.idea/
+.vs/
+.cache/
