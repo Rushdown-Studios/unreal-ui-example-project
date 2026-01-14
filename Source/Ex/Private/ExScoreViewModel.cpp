@@ -1,5 +1,3 @@
-// Fill out your copyright notice in the Description page of Project Settings.
-
 #include "ExScoreViewModel.h"
 
 void UExScoreViewModel::SetId(int32 InId)
